@@ -2,6 +2,9 @@
 kpi-motoculture
 
 # run project
+```bash
+su nodeuser
+```
 backend
 ```bash
 cd backend
