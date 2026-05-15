@@ -14,7 +14,9 @@ node server.js
 
 frontend
 ```bash
-
+npm install
+npm run dev
+npm run build
 ```
 
 docker
@@ -24,5 +26,6 @@ docker
 
 
 ```bash
+
 ```
 
