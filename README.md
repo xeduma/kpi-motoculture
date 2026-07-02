@@ -19,13 +19,51 @@ npm run dev
 npm run build
 ```
 
-docker
-```bash
-
-```
-
-
-```bash
-
-```
-
+motoculture/
+├── .gitignore
+├── README.md
+├── docker-compose.yml          (optionnel)
+│
+├── nginx/
+│   └── motoculture.conf
+│
+├── backend/
+│   ├── .env.example
+│   ├── package.json
+│   ├── server.js
+│   ├── models/
+│   │   └── database.js
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── dashboard.js
+│   │   ├── factures.js
+│   │   ├── produits.js
+│   │   └── misc.js             (devis + clients)
+│   └── services/
+│       └── vosfactures.js
+│
+└── frontend/
+    ├── package.json
+    ├── vite.config.js
+    ├── index.html
+    └── src/
+        ├── main.js
+        ├── App.vue
+        ├── router/
+        │   └── index.js
+        ├── stores/
+        │   └── auth.js
+        ├── composables/
+        │   └── api.js              ← fichier manquant qui bloquait le build
+        ├── views/
+        │   ├── LoginView.vue
+        │   ├── DashboardView.vue
+        │   ├── FacturesView.vue
+        │   └── PiecesView.vue
+        └── components/
+            ├── KpiCard.vue
+            ├── NavBar.vue
+            ├── ChartCA.vue
+            └── SyncButton.vue
