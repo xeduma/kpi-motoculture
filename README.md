@@ -18,7 +18,7 @@ npm install
 npm run dev
 npm run build
 ```
-
+```
 motoculture/
 ├── .gitignore
 ├── README.md
@@ -67,3 +67,4 @@ motoculture/
             ├── NavBar.vue
             ├── ChartCA.vue
             └── SyncButton.vue
+```
