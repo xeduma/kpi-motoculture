@@ -17,6 +17,8 @@ frontend
 npm install
 npm run dev
 npm run build
+move file in teh folder /dist, to /var/www/html/xxxxxxxx
+create the host nginx
 ```
 ```
 motoculture/
