@@ -132,6 +132,8 @@ node server.js
 cd frontend
 npm install
 npm run dev
+npm run build
+
 ```
 
 ---
@@ -149,6 +151,38 @@ PORT=8402
 
 ---
 
+### logo dans le site web
+convertis l'img en .ico
+favicon.io
+
+```bash
+# met les img dans l'environnement frontend
+cp ton-logo.ico frontend/public/favicon.ico
+cp ton-logo-192.png frontend/public/logo192.png
+cp ton-logo-512.png frontend/public/logo512.png
+
+cp logo-192.png frontend/src/assets/logo.png
+nano index.html
+<head>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+nano frontend/src/views/LoginView.vue
+  <img src="@/assets/logo.png" alt="DDVS Motoculture" class="login-logo-img" />
+.login-logo-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+nano frontend/src/components/layout/AppLayout.vue
+  <img src="@/assets/logo.png" alt="DDVS" class="sidebar-logo-img" />
+
+
+
+```
+rebuild l'app
+envoyer le dist/ dans le /var/www/html/xxxx
+
+# api
 ## Authentification
 
 Toutes les routes `/api/*` (sauf `/api/auth/login` et `/api/health`) sont **protégées par JWT**.
