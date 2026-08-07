@@ -169,7 +169,11 @@ nano frontend/src/views/LoginView.vue
 }
 nano frontend/src/components/layout/AppLayout.vue
   <img src="@/assets/logo.png" alt="DDVS" class="sidebar-logo-img" />
-
+.sidebar-logo-img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
 
 
 ```
