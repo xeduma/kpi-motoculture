@@ -11,15 +11,27 @@ cd backend
 node server.js
 
 ```
-
 frontend
 ```bash
 npm install
 npm run dev
 npm run build
-move file in teh folder /dist, to /var/www/html/xxxxxxxx
-create the host nginx
 ```
+move file in the folder /dist, to /var/www/html/xxxxxxxx
+```bash
+dans le dossier : 
+cp -r dist/ /home/nodeuser/
+su debian
+sudo cp -r /home/nodeuser/dist/ /var/www/html/kpi.motoculture.ddvs.fr/
+sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/assets/ /var/www/html/kpi.motoculture.ddvs.fr/
+sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist//index.html /var/www/html/kpi.motoculture.ddvs.fr/
+sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/logo192.png /var/www/html/kpi.motoculture.ddvs.fr/
+sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/logo512.png /var/www/html/kpi.motoculture.ddvs.fr/
+
+sudo rm -r /var/www/html/kpi.motoculture.ddvs.fr/dist/
+```
+create the host nginx
+# architecture
 ```
 motoculture/
 ├── .gitignore
