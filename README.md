@@ -23,6 +23,9 @@ dans le dossier :
 cp -r dist/ /home/nodeuser/
 su debian
 sudo cp -r /home/nodeuser/dist/ /var/www/html/kpi.motoculture.ddvs.fr/
+sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/* /var/www/html/kpi.motoculture.ddvs.fr/
+
+
 sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/assets/ /var/www/html/kpi.motoculture.ddvs.fr/
 sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist//index.html /var/www/html/kpi.motoculture.ddvs.fr/
 sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/logo192.png /var/www/html/kpi.motoculture.ddvs.fr/
