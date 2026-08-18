@@ -22,10 +22,10 @@ move file in the folder /dist, to /var/www/html/xxxxxxxx
 dans le dossier : 
 cp -r dist/ /home/nodeuser/
 su debian
-sudo cp -r /home/nodeuser/dist/ /var/www/html/kpi.motoculture.ddvs.fr/
-sudo cp -r /var/www/html/kpi.motoculture.ddvs.fr/dist/* /var/www/html/kpi.motoculture.ddvs.fr/
+sudo cp -r /home/nodeuser/dist/ /var/www/html/kpi.motoculture.domaine.fr/
+sudo cp -r /var/www/html/kpi.motoculture.domaine.fr/dist/* /var/www/html/kpi.motoculture.domaine.fr/
 
-sudo rm -r /var/www/html/kpi.motoculture.ddvs.fr/dist/
+sudo rm -r /var/www/html/kpi.motoculture.domaine.fr/dist/
 ```
 create the host nginx
 # architecture
@@ -80,9 +80,9 @@ motoculture/
             └── SyncButton.vue
 ```
 
-# DDVS Motoculture — Dashboard
+# domaine Motoculture — Dashboard
 
-Tableau de bord de gestion d'activité pour **DDVS Motoculture**.  
+Tableau de bord de gestion d'activité pour **domaine Motoculture**.  
 Synchronise les données depuis **VosFactures** dans une base SQLite locale, et expose une API REST consommable par le frontend Vue ou tout programme externe.
 
 ---
@@ -161,14 +161,14 @@ nano index.html
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
 
 nano frontend/src/views/LoginView.vue
-  <img src="@/assets/logo.png" alt="DDVS Motoculture" class="login-logo-img" />
+  <img src="@/assets/logo.png" alt="domaine Motoculture" class="login-logo-img" />
 .login-logo-img {
   width: 80px;
   height: 80px;
   object-fit: contain;
 }
 nano frontend/src/components/layout/AppLayout.vue
-  <img src="@/assets/logo.png" alt="DDVS" class="sidebar-logo-img" />
+  <img src="@/assets/logo.png" alt="domaine" class="sidebar-logo-img" />
 .sidebar-logo-img {
   width: 36px;
   height: 36px;
